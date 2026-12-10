@@ -1,0 +1,6 @@
+url: https://github.com/g-wellsa/dsh-plugin-decision-architect
+name: g-wellsa/dsh-plugin-decision-architect
+category: skill
+description:
+  en: Provides technical decision pre-review with assumption checks, comparable options, action steps, and stop-loss constraints.
+  zh: 为技术方案提供评审前检查，包括假设压测、方案比较、行动步骤与止损约束。
